@@ -43,8 +43,8 @@
 
           inherit (pkgs) lib;
 
-          # Workspace rust-version is 1.100.0. Edition 2024 is stable since 1.85.
-          rustToolchain = pkgs.rust-bin.stable.latest.default.override {
+          # Workspace rust-version is 1.100.1. Edition 2024 is stable since 1.85.
+          rustToolchain = pkgs.rust-bin.stable."1.100.1".default.override {
             extensions = [
               "rustfmt"
               "clippy"

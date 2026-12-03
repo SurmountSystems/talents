@@ -5,9 +5,9 @@ members = [
 resolver = "2"
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 authors = [
     "Hunter Beast <hunter@surmount.systems>",
 ]
@@ -15,8 +15,8 @@ license = "Unlicense"
 repository = "https://github.com/SurmountSystems/talents"
 
 [workspace.dependencies]
-talents-bip32 = { path = "crates/bip32", version = "0.1.0" }
-talents-core = { path = "crates/core", version = "0.1.0" }
+talents-bip32 = { path = "crates/bip32", version = "0.1.1" }
+talents-core = { path = "crates/core", version = "0.1.1" }
 
 # core
 bs58 = "0.5.1"
