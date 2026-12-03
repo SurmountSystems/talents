@@ -12,7 +12,7 @@ Talents is tooling for BIP32, BIP39, and Ledger device communication. It is a to
 
 `just check-remote` runs `nix flake check` on the builders already configured for Nix (`nix config show builders`). If that list is empty, it sends the build to `ssh-ng://nixbuilder@surmount-1`, with max-jobs set from half of that machine's `nproc`. No environment variable is required.
 
-`nix develop` provides stable Rust 1.100 (rustfmt, clippy, and the wasm32-unknown-unknown target), cargo-audit, just, pkg-config, clang, and a C toolchain. On Linux it also provides libudev and the hidraw kernel headers.
+`nix develop` provides stable Rust 1.100.1 (rustfmt, clippy, and the wasm32-unknown-unknown target), cargo-audit, just, pkg-config, clang, and a C toolchain. On Linux it also provides libudev and the hidraw kernel headers.
 
 ## Status
 

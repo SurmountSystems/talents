@@ -3,11 +3,11 @@
     "advisory-db": {
       "flake": false,
       "locked": {
-        "lastModified": 1795680487,
-        "narHash": "sha256-qrgFsYkHa/V+XvxTJ+KEHy5bySTOdvTKZ6hv0oans6E=",
+        "lastModified": 1796253258,
+        "narHash": "sha256-JCzwoCioEc2eSzjEoSNNqMJjv7kWIqA09KnKkT2Z9o8=",
         "owner": "RustSec",
         "repo": "advisory-db",
-        "rev": "c9f6c91a44dbad9d71742329e9df061279f9c4be",
+        "rev": "95ffa3a6ea9f8b8b614bc6c85eff2937f9cc758b",
         "type": "github"
       },
       "original": {
@@ -32,12 +32,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
-        "revCount": 1119549,
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "revCount": 1125864,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/nixpkgs-weekly/0.1.1119549%2Brev-d5cc6833999746cffdfe0598f7bc801a57b887a9/01a20c0b-f466-73a3-a47a-6ecabb444d60/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/nixpkgs-weekly/0.1.1125864%2Brev-2786a2a72088ecf32aea5b3ec52099e6a7cff78f/01a2301e-d980-7b00-81e5-40ef3a25360a/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -59,12 +59,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1795689650,
-        "narHash": "sha256-gvke5rg5P9S2TAXdOASCqEPc/OdvPKaHIGoMlbYLJ/E=",
-        "rev": "8771c4aba509d6efb8bf376fd8cb657cce52b013",
-        "revCount": 2380,
+        "lastModified": 1796256626,
+        "narHash": "sha256-/L4uvDrichl8boKZs0QaqdlSAeOezITK6Mhj8bAicAE=",
+        "rev": "65e6dc6424233dc80372f78d01e284978058c139",
+        "revCount": 2385,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/oxalica/rust-overlay/0.1.2380%2Brev-8771c4aba509d6efb8bf376fd8cb657cce52b013/01a21774-00e9-7c22-a791-4cb6fb463b54/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/oxalica/rust-overlay/0.1.2385%2Brev-65e6dc6424233dc80372f78d01e284978058c139/01a2393e-e4c7-7c61-88ad-181dd266a6e5/source.tar.gz"
       },
       "original": {
         "type": "tarball",
